@@ -8,9 +8,9 @@ pipeline {
             }
         }
 
-        stage('stage') {
+        stage('pre-production') {
             steps {
-                echo 'staging...'
+                echo 'pre-production...'
             }
         }
 
