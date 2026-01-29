@@ -2,19 +2,19 @@ pipeline {
     agent any
 
     stages {
-        stage('test') {
+        stage('stahe-1') {
             steps {
                 echo 'testing...'
             }
         }
 
-        stage('pre-production') {
+        stage('stage-2') {
             steps {
                 echo 'pre-production...'
             }
         }
 
-        stage('production') {
+        stage('stage-3') {
             steps {
                 echo 'production...'
             }
